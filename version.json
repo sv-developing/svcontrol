@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "download_url": "https://github.com/sv-developing/svcontrol/releases",
+  "changelog": "Релиз v1.0.0 Deck Pro:\n• Матрица на 12 входов\n• Авто-таймаут титров (5 сек)\n• Кнопка MUTE ALL\n• Полный оффлайн и обновленная система проверки релизов"
+}
